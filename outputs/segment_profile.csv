@@ -1,0 +1,5 @@
+segment,customers,avg_age,avg_income_k,avg_orders,avg_recency_days,avg_order_value,avg_total_spend,discount_pct,online_pct,revenue,customer_share_%,revenue_share_%
+Loyal Champions,440,44.1,109.4,27.4,18.5,3144.7,86263.4,8.2,54.6,37955918.0,22.0,69.7
+Deal Seekers,599,28.2,44.3,13.9,43.1,906.7,12603.1,55.3,70.6,7549252.0,30.0,13.9
+New / Occasional Buyers,586,32.7,62.2,3.3,64.6,1496.6,4919.1,20.1,50.0,2882593.0,29.3,5.3
+At-Risk / Lapsed,375,41.2,70.2,8.8,232.8,1848.1,16243.4,25.0,38.9,6091292.0,18.8,11.2
